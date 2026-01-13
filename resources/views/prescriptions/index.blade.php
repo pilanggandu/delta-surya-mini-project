@@ -49,11 +49,10 @@
                                         Proses
                                     </a>
                                 @else
-                                    <span
-                                        class="inline-flex items-center px-3 py-1.5 text-sm
-                                        bg-gray-300 text-gray-600 rounded-md">
-                                        Selesai
-                                    </span>
+                                    <a href="{{ route('pharmacy.prescriptions.receipt', $p) }}" target="_blank"
+                                        class="inline-flex items-center px-3 py-1.5 text-sm bg-gray-700 text-white rounded-md hover:bg-gray-800 transition">
+                                        Cetak Ulang
+                                    </a>
                                 @endif
                             </div>
                         </td>
